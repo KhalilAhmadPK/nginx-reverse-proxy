@@ -3,7 +3,7 @@
 <div align="center">
 
 [![Nginx](https://img.shields.io/badge/Nginx-1.24-009639?style=for-the-badge&logo=nginx&logoColor=white)](https://nginx.org/)
-[![Node.js](https://img.shields.io/badge/Node.js-18-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
+[![Node.js](https://img.shields.io/badge/Node.js-22-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
 [![SSL](https://img.shields.io/badge/SSL-Self--Signed-yellow?style=for-the-badge&logo=letsencrypt&logoColor=white)]()
 
 **Production-style Nginx setup — reverse proxy, SSL termination, load balancing, and static file serving.**
