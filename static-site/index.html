@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Nginx — Web Server & Reverse Proxy</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, sans-serif;
+      background: #0f1117;
+      color: #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+    }
+    .card {
+      background: #1a1d27;
+      border: 1px solid #2a2d3e;
+      border-radius: 12px;
+      padding: 2.5rem 3rem;
+      text-align: center;
+    }
+    h1 { color: #6c63ff; font-size: 2rem; margin-bottom: .5rem; }
+    p  { color: #8892a4; margin: .5rem 0; }
+    .badge {
+      display: inline-block;
+      background: #14271f;
+      color: #22c55e;
+      border: 1px solid #22c55e;
+      border-radius: 6px;
+      padding: .25rem .75rem;
+      font-size: .85rem;
+      margin-top: 1rem;
+    }
+    .links { margin-top: 1.5rem; display: flex; gap: 1rem; justify-content: center; }
+    a {
+      color: #6c63ff;
+      text-decoration: none;
+      padding: .5rem 1rem;
+      border: 1px solid #6c63ff;
+      border-radius: 8px;
+      font-size: .9rem;
+    }
+    a:hover { background: #6c63ff; color: white; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Nginx — Web Server & Reverse Proxy</h1>
+    <p>Served directly by Nginx — no backend needed</p>
+    <div class="badge">🟢 HTTPS Active</div>
+    <div class="links">
+      <a href="/app1">App 1</a>
+      <a href="/app2">App 2</a>
+      <a href="/api">Load Balancer</a>
+    </div>
+  </div>
+</body>
+</html>
